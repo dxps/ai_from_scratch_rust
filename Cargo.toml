@@ -4,8 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [[bin]]
-path = "src/5_learning.rs"
-name = "5_learning"
+path = "src/4_anding.rs"
+name = "4_anding"
 
 [dependencies]
 

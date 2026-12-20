@@ -1,3 +1,8 @@
+/// ----------------------------------------------------
+/// With the hand picked weights (1, 1) and bias (-1.5),
+/// the perceptron behaves like an AND gate.
+/// ----------------------------------------------------
+
 struct Perceptron {
     w: [f32; 2], // Weights (fixed at 2 inputs)
     b: f32,      // Bias
