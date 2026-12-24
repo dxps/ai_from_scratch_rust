@@ -1,5 +1,6 @@
 /// ----------------------------------------------------
-/// ...
+/// A perceptron that learns from the training data. It
+/// starts with all weights at zero.
 /// ----------------------------------------------------
 
 struct Perceptron {

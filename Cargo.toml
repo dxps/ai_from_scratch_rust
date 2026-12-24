@@ -13,6 +13,10 @@ name = "4_anding"
 path = "src/5_learning.rs"
 name = "5_learning"
 
+[[bin]]
+path = "src/6_smooth_sigmoid.rs"
+name = "6_smooth_sigmoid"
+
 ##############
 [dependencies]
 ##############
